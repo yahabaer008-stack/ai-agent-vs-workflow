@@ -1,0 +1,9 @@
+{
+  "hosting": [
+    {
+      "target": "aivswf-20260505-2155-a4b2",
+      "public": "public",
+      "ignore": ["firebase.json", "**/.*"]
+    }
+  ]
+}

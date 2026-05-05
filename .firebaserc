@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "n8n-workflow-builder-app"
+  },
+  "targets": {
+    "n8n-workflow-builder-app": {
+      "hosting": {
+        "aivswf-20260505-2155-a4b2": [
+          "aivswf-20260505-2155-a4b2"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
